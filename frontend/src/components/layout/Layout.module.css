@@ -1,0 +1,38 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainContainer {
+  display: flex;
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  background-color: var(--bg-color);
+  overflow-y: auto;
+  height: calc(100vh - 70px);
+}
+
+.pageWrapper {
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .mainContainer {
+    flex-direction: column;
+  }
+  
+  .content {
+    height: calc(100vh - 70px - 60px); /* Minus navbar and bottom sidebar */
+    margin-bottom: 60px;
+  }
+  
+  .pageWrapper {
+    padding: 16px;
+  }
+}

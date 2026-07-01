@@ -1,0 +1,19 @@
+:root {
+  --primary-color: #0B192C; /* Navy Blue */
+  --secondary-color: #FFFFFF; /* White */
+  --accent-income: #2ECC71; /* Green */
+  --accent-expense: #E74C3C; /* Red */
+  --accent-ai: #F1C40F; /* Gold */
+  
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --bg-color: #F4F7F6;
+  --bg-card: #FFFFFF;
+  
+  --border-color: #E0E0E0;
+  
+  --border-radius: 12px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+  
+  --transition-speed: 0.3s;
+}

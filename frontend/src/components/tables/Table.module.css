@@ -1,0 +1,61 @@
+.tableContainer {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.categoryBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background-color: var(--bg-color);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.iconBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  transition: color var(--transition-speed);
+}
+
+.iconBtn:hover {
+  color: var(--primary-color);
+}
+
+.iconBtn.danger:hover {
+  color: var(--accent-expense);
+}
+
+.emptyTable {
+  padding: 32px;
+  text-align: center;
+  color: var(--text-secondary);
+}
